@@ -1,4 +1,4 @@
--- TaskFlow Lite: import ovog fajla (npr. mysql -u root < api/database.sql)
+
 CREATE DATABASE IF NOT EXISTS euroskills_tracker
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
