@@ -1,11 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/**
- * Vraća PDO konekciju ka bazi euroskills_tracker.
- * Koristite je u add_task.php: require __DIR__ . '/db.php'; $pdo = getDb();
- * Greške baze se bacaju kao PDOException (uhvatite ih u try/catch).
- */
+
 function getDb(): PDO
 {
     static $pdo = null;
